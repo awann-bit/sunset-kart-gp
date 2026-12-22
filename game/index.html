@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Bay GP — Kart Racer</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 12px; padding: 16px;
+    background: linear-gradient(160deg, #2b1055 0%, #7597de 55%, #ff9a76 100%);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #fff;
+  }
+  h1 { margin: 0; font-size: 30px; letter-spacing: .5px; text-shadow: 0 3px 14px rgba(0,0,0,.45); }
+  h1 .sun { color: #ffcf3f; }
+  canvas {
+    width: min(1280px, 97vw); aspect-ratio: 16 / 9; height: auto;
+    border-radius: 18px; box-shadow: 0 24px 70px rgba(0,0,0,.55);
+    background: #57a64b;
+  }
+  .help {
+    display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center;
+    font-size: 15px; font-weight: 650; text-shadow: 0 2px 8px rgba(0,0,0,.5);
+  }
+  .help b {
+    background: rgba(13,15,22,.75); border: 1px solid rgba(255,255,255,.35);
+    border-radius: 7px; padding: 1px 8px; font-weight: 850;
+  }
+  .tag { margin: 0; font-size: 15px; opacity: .92; text-align: center; }
+</style>
+</head>
+<body>
+<h1>🌅 <span class="sun">SUNSET BAY GP</span> 🏎️</h1>
+<canvas id="game" width="1280" height="720"></canvas>
+<div class="help">
+  <span><b>W A S D</b> / <b>← ↑ ↓ →</b> drive</span>
+  <span><b>SHIFT</b> drift</span>
+  <span><b>SPACE</b> use item</span>
+  <span><b>P</b> pause</span>
+  <span><b>R</b> restart</span>
+  <span><b>M</b> mute</span>
+</div>
+<p class="tag">8 karts · 3 laps · item boxes, boost pads, banana peels &amp; coconut shots — you start last, finish first!</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
